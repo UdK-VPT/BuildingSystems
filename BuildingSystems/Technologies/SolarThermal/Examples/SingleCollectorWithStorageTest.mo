@@ -32,7 +32,7 @@ model SingleCollectorWithStorageTest
   Controls.Continuous.LimPID conPID(
     yMin = 0.01,
     controllerType = Modelica.Blocks.Types.SimpleController.PI,
-    reverseAction = true,
+    reverseActing = false,
     k = 0.001,
     Ti = 0.001,
     yMax = 1)

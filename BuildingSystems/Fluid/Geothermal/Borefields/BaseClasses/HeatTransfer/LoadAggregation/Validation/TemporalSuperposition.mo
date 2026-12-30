@@ -4,7 +4,7 @@ model TemporalSuperposition "This validation case applies temporal superposition
 
   parameter Modelica.Units.SI.TemperatureDifference supPos=
       BuildingSystems.Fluid.Geothermal.Borefields.BaseClasses.HeatTransfer.LoadAggregation.temporalSuperposition(
-      i=6,
+      i=5,
       QAgg_flow={2,1e6,3,1e6,1e6},
       kappa={0.4,0,0.2,1,0},
       curCel=3) "Temporal superposition";

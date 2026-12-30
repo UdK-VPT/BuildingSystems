@@ -32,8 +32,8 @@ model PartialInletStratification
     redeclare package Medium = Medium)
     annotation (Placement(transformation(extent={{80,80},{100,100}})));
   Modelica.Blocks.Interfaces.RealInput T[nEle](
-    final unit = "K",
-    displayUnit = "degC")
+    each final unit = "K",
+    each displayUnit = "degC")
     annotation (Placement(transformation(extent={{-20,-20},{20,20}},rotation=-90,origin={0,100})));
 protected
   Modelica.Units.SI.MassFlowRate m_flow_eq[nEle];
