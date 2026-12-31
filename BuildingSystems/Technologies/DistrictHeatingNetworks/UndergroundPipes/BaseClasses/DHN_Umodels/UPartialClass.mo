@@ -15,7 +15,7 @@ partial model UPartialClass
     BuildingSystems.Technologies.DistrictHeatingNetworks.UndergroundPipes.BaseClasses.PipeInfo(d_i = 0.1);
   parameter Integer nPipes( min=2)
     "Number of pipes";
-  Modelica.Blocks.Interfaces.RealOutput[nPipes] U(unit="W/(m.K)")
+  Modelica.Blocks.Interfaces.RealOutput[nPipes] U(each unit="W/(m.K)")
     annotation (Placement(transformation(extent={{80,-10},{100,10}})));
   annotation (Icon(coordinateSystem(preserveAspectRatio=false, extent={{-100,-100},
             {100,100}}), graphics={Rectangle(extent={{-100,100},{100,-100}},
